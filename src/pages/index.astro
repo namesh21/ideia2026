@@ -1,0 +1,209 @@
+---
+import Base from '../layouts/Base.astro';
+
+const media = 'https://ideiaagenciadigital.com.br/wp-content/uploads';
+const whatsapp = 'https://api.whatsapp.com/send/?phone=555130857878&text&type=phone_number&app_absent=0';
+const slides = [
+  {
+    image: `${media}/2026/07/Banner-1.webp`,
+    headline: 'Mais vendas. Mais escala. Mais performance.',
+    text: 'Google e Meta Ads com estratégia orientada a resultado.',
+    link: 'https://ideiaagenciadigital.com.br/trafego-pago/',
+  },
+  {
+    image: `${media}/2026/07/Banner-2.webp`,
+    headline: 'Mais relevância. Mais autoridade. Mais resultado.',
+    text: 'Conteúdo estratégico para marcas que querem crescer nas redes sociais.',
+    link: 'https://ideiaagenciadigital.com.br/redes-sociais/',
+  },
+  {
+    image: `${media}/2026/07/Banner-3.webp`,
+    headline: 'Projetamos sites exclusivos, com design sofisticado, arquitetura estratégica, SEO e foco em conversão para transformar visitantes em clientes.',
+    text: '',
+    link: 'https://ideiaagenciadigital.com.br/criacao-sites/',
+  },
+];
+
+const services = [
+  ['Tráfego pago', 'Gestão completa de redes sociais: do planejamento de campanhas à criação de artes e gerenciamento de anúncios no Instagram, Facebook e plataformas do Google.'],
+  ['Gestão de redes sociais', 'Criação de conteúdo orgânico: produção estratégica e publicações semanais no Facebook e Instagram, mantendo sua marca sempre presente, relevante e conectada ao seu público.'],
+  ['Otimização SEO', 'Torne sua empresa fácil de achar nos principais buscadores e conquiste mais clientes. Alta conversão com visibilidade garantida no Google e outros motores de busca.'],
+  ['Criação de sites', 'Desenvolvimento de sites responsivos, modernos e rápidos, adaptados para todos os dispositivos. Criamos sites institucionais, landing pages e lojas virtuais.'],
+  ['Identidade visual', 'Planejamento e criação de identidade visual completa, incluindo manual de aplicação da marca. Uma identidade bem estruturada é essencial para o sucesso e reconhecimento da sua empresa.'],
+  ['Hospedagem de site', 'Hospedagem de sites com alta performance, segurança e estabilidade. Garanta que seu site esteja sempre disponível, com carregamento rápido e suporte técnico confiável.'],
+];
+
+const process = [
+  ['Expertise', 'Profissionais qualificados, com treinamentos frequentes e certificações reconhecidas.', 'Expertise.png'],
+  ['Análise', 'Enviamos relatórios regulares com avaliação detalhada de desempenho.', 'Analise.png'],
+  ['Resultado', 'Trabalhamos para melhorar, de forma contínua, os resultados das suas campanhas.', 'Resultado.png'],
+  ['Atendimento', 'Atendimento rápido e especializado, com foco total em marketing digital.', 'Atendimento.png'],
+];
+
+const clients = [
+  ['Tecnopuc','Tecnopuc.png'], ['PUCRS','Cliente-PUC.png'], ['Volkmann','volkmann-1-1.png'],
+  ['Dagua Natural','dagua-natural.png'], ['Advance','advance.png'], ['Ativa','ativa.png'],
+  ['Cortinas e Cia','Cortinas-e-cia.png'], ['Global','global.png'], ['Sindirodosul','sindirodosul.png'], ['UTI','uti.png'],
+];
+
+const testimonials = [
+  ['Correto', 'Correto-1.png', 'O novo site da Clínica Correto superou nossas expectativas. Agora nossos pacientes encontram informações de maneira simples e clara. O site ficou moderno, fácil de navegar, e ajudou muito no nosso atendimento.'],
+  ['Volkmann', 'Volkmann.png', 'Com a Ideia Agência Digital, renovamos nossa identidade visual, lançamos um site moderno e fortalecemos as redes sociais. O resultado foi mais engajamento, mais clientes e crescimento nas vendas do e-commerce.'],
+  ['Planalto', 'Planalto-1.png', 'A parceria com a Ideia foi essencial para expandir nossa presença online. Otimizamos o SEO, criamos conteúdo estratégico e campanhas de Google Ads, aumentando a venda de passagens em todo o Brasil.'],
+  ['Cia do Consórcio', 'Cia-Consorcio.png', 'A Ideia criou nosso logo e desenvolveu um site moderno. O trabalho já nos coloca em destaque nas buscas orgânicas, gerando mais visibilidade e oportunidades.'],
+  ['Tee Global', 'TeeGlobal.png', 'Com a estratégia de tráfego pago e gestão das redes sociais, conquistamos mais visibilidade, engajamento e clientes.'],
+  ['Reino Pizza', 'Reino-Pizza.png', 'Com logo e site criados pela Ideia, além da gestão de conteúdo e tráfego no Meta, conquistamos 50% a mais de vendas em 6 meses.'],
+];
+
+const portfolios = [
+  ['Site Pacheco', 'Site-Pacheco.webp'],
+  ['Identidade visual Fernanda', 'Logo-Fernanda.webp'],
+  ['Site Tecnopuc', 'Site-Tecnopuc-1.webp'],
+  ['Identidade Recanto da Alegria', 'Logo-Recanto-1.webp'],
+  ['Site Colabora', 'Site-Colabora.webp'],
+  ['Identidade Volkmann', 'Logo-Volkmann.webp'],
+];
+
+const logoBase = `${media}/2025/07`;
+const logoClients = `${media}/2025/07`;
+const assets2026 = `${media}/2026/07`;
+---
+
+<Base title="Agência de Marketing Digital em Porto Alegre | Ideia Agência" description="Agência de marketing digital em Porto Alegre especializada em tráfego pago, SEO, criação de sites e redes sociais. Resultados reais para o seu negócio.">
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+  <header class="site-header">
+    <a class="logo" href="#inicio" aria-label="Ideia Agência Digital, início"><img src={`${logoBase}/IDEIA-MARCA-2025-WHITE.svg`} alt="Ideia Agência Digital" /></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+    <nav class="main-nav" id="main-nav" aria-label="Menu principal">
+      <a class="active" href="#inicio">Home</a><a href="#ideia">Ideia</a>
+      <div class="nav-dropdown"><a href="#portfolio">Portfólio <span>⌄</span></a><div class="dropdown-menu"><a href="#portfolio">Site</a><a href="#portfolio">Landing Page</a><a href="#portfolio">Loja Virtual</a><a href="#portfolio">Identidade Visual</a></div></div>
+      <div class="nav-dropdown"><a href="#servicos">Serviços <span>⌄</span></a><div class="dropdown-menu"><a href="#servicos">Tráfego Pago</a><a href="#servicos">Gestão de Redes Sociais</a><a href="#servicos">Criação de Sites</a><a href="#servicos">Identidade Visual</a><a href="#servicos">SEO</a><a href="#servicos">Hospedagem</a></div></div>
+      <a href="https://ideiaagenciadigital.com.br/blog/">Blog</a><a href="https://ideiaagenciadigital.com.br/contato/">Contato</a>
+    </nav>
+    <a class="header-cta" href={whatsapp} target="_blank" rel="noreferrer">Entre em contato</a>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" id="inicio" aria-label="Destaques da agência">
+      <div class="hero-slides" aria-live="polite">
+        {slides.map((slide, index) => (
+          <article class:list={['hero-slide', index === 0 && 'is-active']} style={`--slide-image:url('${slide.image}')`} data-slide={index}>
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+              <p class="hero-kicker">Agência de Marketing Digital</p>
+              <h1>{slide.headline}</h1>
+              {slide.text && <p class="hero-subtitle">{slide.text}</p>}
+              <a class="button button-orange" href={slide.link}>Saiba mais sobre nosso serviço</a>
+            </div>
+          </article>
+        ))}
+      </div>
+      <button class="hero-arrow hero-prev" type="button" aria-label="Destaque anterior">‹</button>
+      <button class="hero-arrow hero-next" type="button" aria-label="Próximo destaque">›</button>
+      <a class="whatsapp-float" href={whatsapp} target="_blank" rel="noreferrer" aria-label="Entre em contato pelo WhatsApp">
+        <svg viewBox="0 0 448 512" aria-hidden="true"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>
+      </a>
+    </section>
+
+    <section class="intro section" id="ideia">
+      <div class="intro-top content-width">
+        <div class="intro-image"><img src={`${media}/2026/07/Ideia1-1024x758.webp`} alt="Mãos usando um smartphone com símbolos de comunicação e marketing digital" /><span class="speech-bubble bubble-a"></span><span class="speech-bubble bubble-b"></span></div>
+        <div class="intro-copy">
+          <h2>Soluções Completas<br />em Marketing Digital</h2>
+          <p>Ideia Digital especialista em Tráfego Pago e Criação de Site. Uma agência full service especializada em marketing digital, com foco também em Redes Sociais e Identidade Visual. Criamos estratégias personalizadas para destacar sua marca, fortalecer sua presença digital e impulsionar resultados reais online.</p>
+          <div class="partner-logos"><img src={`${media}/2025/07/Meta.png`} alt="Meta Business Partner" /><img src={`${media}/2025/07/Google.png`} alt="Google Partner" /></div>
+        </div>
+      </div>
+      <div class="since content-width">
+        <div class="since-heading"><h3>Desde 2012 ajudando marcas a crescer no digital.</h3><a class="button button-black" href="#contato">Quero receber consultoria gratuita</a></div>
+        <p>Entregamos resultados de alta performance com estratégias inteligentes, alinhados aos objetivos do cliente e às tendências do mercado digital. Cada projeto é conduzido com foco, análise e inovação para gerar impacto real e mensurável.</p>
+        <p>Contamos com um time experiente e totalmente imerso no universo digital, que compartilha conhecimento e vivência constante para entregar soluções inovadoras e eficazes.</p>
+      </div>
+    </section>
+
+    <section class="services section" id="servicos">
+      <div class="content-width">
+        <p class="section-kicker">A IDEIA TE AJUDA</p><h2>Nossos Serviços</h2>
+        <a class="button button-orange" href="https://ideiaagenciadigital.com.br/servicos">Conheça nossas soluções digitais</a>
+        <div class="service-grid">
+          {services.map(([title, description]) => <article class="service-card"><h3>{title}</h3><p>{description}</p></article>)}
+        </div>
+      </div>
+    </section>
+
+    <section class="business section">
+      <div class="content-width">
+        <p class="section-kicker">NOSSO NEGÓCIO</p><h2>Boas Ideias Geram Bons Resultados</h2>
+        <p class="business-intro">Nosso negócio é impulsionar marcas no digital com soluções criativas, eficientes e sob medida. Trabalhamos de forma completa e personalizada, entendendo a realidade de cada cliente para conectar sua empresa às oportunidades certas com estratégia e foco em resultado.<br />Saiba como trabalhamos:</p>
+        <div class="process-grid">
+          {process.map(([title, description, image]) => <article class="process-card"><img src={`${media}/2025/08/${image}`} alt="" /><h3>{title}</h3><p>{description}</p></article>)}
+        </div>
+      </div>
+    </section>
+
+    <section class="google-partner section">
+      <div class="partner-layout content-width">
+        <div><p class="section-kicker">NOSSA AGÊNCIA É</p><h2>Google Partner</h2><p>Fazemos parte dos 8% das agências brasileiras com o selo Google Partner Premier, reconhecimento concedido às empresas que atingem os mais altos padrões de performance, expertise e boas práticas em campanhas no Google Ads. Essa certificação assegura excelência na gestão, estratégia e otimização de todas as campanhas que desenvolvemos.</p></div>
+        <img src={`${media}/2026/07/Google-Partner.webp`} alt="Google Partner Premier" />
+      </div>
+    </section>
+
+    <section class="numbers section">
+      <div class="content-width">
+        <p class="section-kicker">CONHEÇA MAIS</p><h2>Ideia Agência Digital</h2>
+        <div class="stats-grid"><div><strong>+ 0</strong><span>clientes atendidos</span></div><div><strong>+ 0 M</strong><span>de reais em anúncios</span></div><div><strong>+ 0 M</strong><span>em campanhas</span></div><div><strong>+ 0</strong><span>anos de experiência</span></div></div>
+        <h3 class="clients-title">Nossos Clientes</h3>
+        <div class="client-logos">{clients.map(([name, image]) => <div><img src={`${logoClients}/${image}`} alt={name} loading="lazy" /></div>)}</div>
+      </div>
+    </section>
+
+    <section class="testimonials section">
+      <div class="content-width"><h2>Depoimentos</h2>
+        <div class="testimonial-grid">{testimonials.map(([name, image, quote]) => <article class="testimonial-card"><span class="quote-mark">”</span><p>{quote}</p><div class="review-stars" aria-label="5 de 5 estrelas">★★★★★</div><div class="review-author"><img src={`${logoClients}/${image}`} alt="" loading="lazy" /><strong>{name}</strong></div></article>)}</div>
+        <a class="button button-orange" href={whatsapp} target="_blank" rel="noreferrer">Seja também um cliente Ideia</a>
+      </div>
+    </section>
+
+    <section class="portfolio section" id="portfolio">
+      <div class="content-width"><p class="section-kicker">PROJETOS EXECUTADOS</p><h2>Portfólio</h2>
+        <div class="portfolio-grid">{portfolios.map(([title, image]) => <article class="portfolio-card"><img src={`${assets2026}/${image}`} alt={title} loading="lazy" /><h3>{title}</h3></article>)}</div>
+      </div>
+    </section>
+
+    <section class="final-cta section" id="contato"><div><p>SUA EMPRESA</p><h2>Pronta para<br />Conquistar o Digital</h2><a class="button button-black" href={whatsapp} target="_blank" rel="noreferrer">Descubra como crescer com a gente</a></div></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main content-width">
+      <div class="footer-about"><img src={`${logoBase}/Ideia-preto-1024x365.png`} alt="Ideia Agência Digital" /><p>Agência de marketing digital focada em tráfego pago, gerenciamento de redes, SEO, criação de site e identidade visual. Boas ideias geram bons resultados.</p><div class="social-links"><a href="https://instagram.com/agenciaideiadigital/" aria-label="Instagram">◎</a><a href="https://facebook.com/ideiaagenciadigital" aria-label="Facebook">f</a><a href="https://linkedin.com/company/ideiaagenciadigital" aria-label="LinkedIn">in</a></div></div>
+      <div><h3>Páginas</h3><a href="#inicio">Home</a><a href="#ideia">Ideia</a><a href="#portfolio">Portfólio</a><a href="#servicos">Serviços</a><a href="https://ideiaagenciadigital.com.br/blog/">Blog</a><a href="https://ideiaagenciadigital.com.br/contato/">Contato</a><a href="https://ideiaagenciadigital.com.br/politica-de-privacidade/">Política de Privacidade</a></div>
+      <div><h3>Contato</h3><h4>Telefone</h4><a href="tel:+555130857878">+55 51 3085-7878</a><h4>Atendimento</h4><p>De Segunda à Sexta,<br />das 09h às 12h e das 13h às 18h</p><a href={whatsapp} target="_blank" rel="noreferrer">Faça parte da equipe</a></div>
+    </div>
+    <div class="copyright">© Copyright 2025 – Todos os direitos reservados à Ideia Agência Digital.</div>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector<HTMLButtonElement>('.menu-toggle');
+    const nav = document.querySelector<HTMLElement>('.main-nav');
+    toggle?.addEventListener('click', () => {
+      const open = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', String(!open));
+      nav?.classList.toggle('is-open', !open);
+    });
+    nav?.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => {
+      toggle?.setAttribute('aria-expanded', 'false');
+      nav.classList.remove('is-open');
+    }));
+
+    const allSlides = [...document.querySelectorAll<HTMLElement>('.hero-slide')];
+    let currentSlide = 0;
+    const showSlide = (index: number) => {
+      currentSlide = (index + allSlides.length) % allSlides.length;
+      allSlides.forEach((slide, i) => slide.classList.toggle('is-active', i === currentSlide));
+    };
+    document.querySelector('.hero-prev')?.addEventListener('click', () => showSlide(currentSlide - 1));
+    document.querySelector('.hero-next')?.addEventListener('click', () => showSlide(currentSlide + 1));
+    window.setInterval(() => showSlide(currentSlide + 1), 6000);
+  </script>
+</Base>
+
